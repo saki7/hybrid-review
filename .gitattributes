@@ -1,0 +1,2 @@
+*.sh text eol=lf
+reviewer/preamble.md text eol=lf

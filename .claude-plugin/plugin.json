@@ -1,0 +1,4 @@
+{
+  "name": "hybrid-review",
+  "description": "OpenAIのモデルとClaudeのモデルにレビューを依頼するスキルと、Claudeのレビュー担当の定義"
+}
